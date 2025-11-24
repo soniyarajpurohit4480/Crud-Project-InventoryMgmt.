@@ -1,0 +1,53 @@
+:root{
+  --bg:#0b1220; --card:#0f1724; --accent:#4f46e5; --muted:#94a3b8; --glass: rgba(255,255,255,0.03);
+  --radius:12px; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+*{box-sizing:border-box}
+html,body{height:100%; margin:0; background:linear-gradient(180deg,#071023,#071428); color:#e6eef8}
+.wrap{max-width:1100px; margin:28px auto; padding:20px; border-radius:12px;}
+
+/* Topbar */
+.topbar{display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:16px}
+.topbar h1{margin:0; font-size:20px}
+.muted{color:var(--muted); font-size:13px}
+
+/* Controls */
+.controls{display:flex; gap:8px; align-items:center}
+.controls input, .controls select{padding:8px 10px; border-radius:8px; border:1px solid rgba(255,255,255,0.04); background:transparent; color:inherit}
+.controls button{padding:8px 10px; border-radius:8px; border:0; background:var(--accent); color:white; cursor:pointer}
+.importLabel{display:inline-flex; align-items:center; gap:6px; padding:8px 10px; border-radius:8px; border:1px solid rgba(255,255,255,0.04)}
+.importLabel input{display:none}
+
+/* Layout */
+.grid{display:grid; grid-template-columns:1fr 300px; gap:16px}
+.left{min-width:0}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); padding:12px; border-radius:10px}
+
+/* Table */
+.items-table{width:100%; border-collapse:collapse}
+.items-table th, .items-table td{padding:10px 12px; text-align:left; font-size:14px}
+.items-table thead th{color:var(--muted); font-size:13px; border-bottom:1px solid rgba(255,255,255,0.03)}
+.items-table tbody tr:nth-child(odd){background:rgba(255,255,255,0.01)}
+.tag{display:inline-block; padding:6px 8px; font-size:12px; border-radius:8px}
+.tag.low{background:rgba(239,68,68,0.12); color:#ef4444}
+.tag.ok{background:rgba(16,185,129,0.08); color:#10b981}
+
+/* Sidebar stats */
+.sidebar{display:flex; flex-direction:column; gap:10px}
+.stat h3{margin:0; font-size:13px; color:var(--muted)}
+.stat p{margin:6px 0 0; font-weight:700; font-size:18px}
+
+/* Modal */
+.modal-backdrop{position:fixed; inset:0; display:none; align-items:center; justify-content:center; background:rgba(2,6,23,0.6); z-index:40}
+.modal{width:100%; max-width:520px; padding:18px; border-radius:12px}
+.form-grid{display:grid; grid-template-columns:1fr 1fr; gap:10px}
+.form-grid input{padding:10px; border-radius:8px; border:1px solid rgba(255,255,255,0.04); background:transparent; color:inherit}
+.modal-actions{grid-column:1 / -1; display:flex; gap:8px; justify-content:flex-end; margin-top:8px}
+#cancelBtn{background:transparent; border:1px solid rgba(255,255,255,0.04); color:inherit; padding:8px 12px}
+#saveBtn{background:var(--accent); color:white; padding:8px 12px; border-radius:8px}
+
+/* Responsive */
+@media (max-width:880px){
+  .grid{grid-template-columns:1fr}
+  .form-grid{grid-template-columns:1fr}
+}

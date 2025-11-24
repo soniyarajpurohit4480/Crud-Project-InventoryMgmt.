@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Inventory Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Inventory Manager</h1>
+      <button id="btnAdd">+ Add Item</button>
+    </header>
+
+    <table id="table">
+      <thead>
+        <tr>
+          <th>SKU</th>
+          <th>Name</th>
+          <th>Category</th>
+          <th>Price</th>
+          <th>Qty</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-box">
+      <h2>Add / Edit Item</h2>
+      <form id="itemForm">
+        <input id="sku" placeholder="SKU" required />
+        <input id="name" placeholder="Name" required />
+        <input id="category" placeholder="Category" />
+        <input id="price" type="number" placeholder="Price" />
+        <input id="qty" type="number" placeholder="Quantity" required />
+        <button type="submit">Save</button>
+        <button type="button" id="cancelBtn">Cancel</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
